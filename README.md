@@ -110,3 +110,7 @@ app.py               Streamlit scorer
 reports/             metrics after training
 tests/               data-cleaning checks
 ```
+
+## Contributors
+
+- Nang Anika Chowhin
